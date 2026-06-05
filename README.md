@@ -1,2 +1,2 @@
 # WebPortofolio
-ini adalah website sederhana portofolio
+ini adalah website portofolio
